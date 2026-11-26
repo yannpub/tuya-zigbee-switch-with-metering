@@ -115,7 +115,7 @@ PLUG___ELIVCO_LSPA9:   # TODO: check key naming against neighbouring entries
   old_zb_models: null
   stock_manufacturer_id: 4417
   stock_image_type: 54179   # confirm in Z2M debug logs during an OTA attempt
-  firmware_image_type: <NEXT_FREE_NUMBER>   # TODO: must be unique; 43556 is already used by the Aubess PM entry
+  firmware_image_type: 47030   # TODO: must be unique; 43556 is already used by the Aubess PM entry
   build: yes
   status: in_progress
   info: Power monitoring needs the BL0937 metering PR (#497) plus board-specific support, which is not yet merged
